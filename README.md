@@ -66,4 +66,4 @@ A fitness coach bot that will not change a plan until its safety checks pass and
 
 ---
 
-Off screen I snowboard in North Idaho and keep a small bot team for the rest.
+Off screen I snowboard and keep a small bot team for the rest.
