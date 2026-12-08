@@ -2,7 +2,9 @@ Hi, I'm Matt. I build AI agent workflows to solve business problems, and I ship 
 
 I scope the work, agents help build it, and I review every change before it ships. Lately that looks like vendor review, post-sale discovery, and a small team of Grok Bots.
 
-I'm open to my next role, especially remote DevRel, solutions engineering, and applied AI work. [Get in touch](https://www.linkedin.com/in/mattclarksnow/).
+I'm open to my next role, especially remote DevRel, solutions engineering, and applied AI work. 
+
+[Get in touch](https://www.linkedin.com/in/mattclarksnow/).
 
 <p>
 <a href="https://www.linkedin.com/in/mattclarksnow/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -10,7 +12,7 @@ I'm open to my next role, especially remote DevRel, solutions engineering, and a
 <a href="https://x.com/trader_snow"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
 
-### What I work on
+### What I've been working on
 
 <table>
 <tr>
