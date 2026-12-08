@@ -6,7 +6,7 @@ I scope the work, agents help build it, and I review every change before it ship
 
 I'm open to my next role, especially remote DevRel, solutions engineering, and applied AI work. 
 
-[Get in touch](https://www.linkedin.com/in/mattclarksnow/).
+Get in touch:
 
 <p>
 <a href="https://www.linkedin.com/in/mattclarksnow/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
