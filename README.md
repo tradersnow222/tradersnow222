@@ -12,7 +12,6 @@ Get in touch:
 <a href="https://x.com/trader_snow"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/mattclarksnow/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 &nbsp;
-<a href="https://x.com/trader_snow"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
 
 ### What I've been working on
