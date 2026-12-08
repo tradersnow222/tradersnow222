@@ -1,4 +1,6 @@
-Hey, I'm Matt! I build AI agent workflows to solve business problems, and I ship consumer apps on the side.
+#### Hey, I'm Matt! 
+
+I build AI agent workflows to solve business problems, and I ship consumer apps on the side.
 
 I scope the work, agents help build it, and I review every change before it ships. Lately that looks like vendor review, post-sale discovery, and a small team of Grok Bots.
 
