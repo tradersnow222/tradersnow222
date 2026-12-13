@@ -22,7 +22,7 @@ Get in touch:
 <p><b>Vendor and customer workflows</b><br>
 Turning messy intake, research, and approvals into records a team can reuse.</p>
 <ul>
-<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a></li>
+<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a> (<a href="https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ">live bot</a>)</li>
 <li><a href="https://github.com/tradersnow222/sa-discovery-bot">SA Discovery Bot</a></li>
 </ul>
 </td>
@@ -40,39 +40,6 @@ Three consumer iOS apps on the App Store, built nights and weekends.</p>
 <ul>
 <li><a href="https://apps.apple.com/us/developer/westhaven-holdings-llc/id1827716142">App Store portfolio</a></li>
 </ul>
-</td>
-</tr>
-</table>
-
-### Featured repos
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/tradersnow222/acme-vendor-onboarding"><b>Acme vendor onboarding</b></a><br>
-A local vendor-review workflow: intake, public-page research, approval routing, and risk tiers that decide who has to sign off.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/tradersnow222/sa-discovery-bot"><b>SA discovery bot</b></a><br>
-Discovery prep and notes for post-sale solutions architects, from kickoff through rollout and a business review.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/tradersnow222/snowstack"><b>snowstack</b></a><br>
-Open skills for Grok Bot, including one that suggests an existing bot before you start a new one from scratch.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/tradersnow222/snow-watch"><b>snow-watch</b></a><br>
-Powder alerts tailored to how you ride. A script scores the day. The bot just says it in plain words.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/tradersnow222/gainzbot"><b>Gainzbot</b></a><br>
-A fitness coach bot that will not change a plan until its safety checks pass and you say yes.
-</td>
-<td width="50%" valign="top">
 </td>
 </tr>
 </table>
