@@ -19,16 +19,27 @@ Get in touch:
 <table>
 <tr>
 <td width="33%" valign="top">
-<b>Vendor and customer workflows</b><br>
-Turning messy <a href="https://github.com/tradersnow222/enterprise-vendor-management">vendor intake, research, and approvals</a> and <a href="https://github.com/tradersnow222/sa-discovery-bot">post-sale discovery</a> into records a team can actually reuse.
+<p><b>Vendor and customer workflows</b><br>
+Turning messy intake, research, and approvals into records a team can reuse.</p>
+<ul>
+<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a></li>
+<li><a href="https://github.com/tradersnow222/sa-discovery-bot">SA Discovery Bot</a></li>
+</ul>
 </td>
 <td width="33%" valign="top">
-<b>Agent teams</b><br>
-<a href="https://github.com/tradersnow222/snowstack">Grok Bots</a> and Cursor cloud agents with <a href="https://github.com/tradersnow222/agent-team-state">verified shared state</a> that plan, build, and stop for a human decision.
+<p><b>Agent teams</b><br>
+Grok Bots and Cursor cloud agents that plan, build, and stop for a human decision.</p>
+<ul>
+<li><a href="https://github.com/tradersnow222/snowstack">Snowstack</a></li>
+<li><a href="https://github.com/tradersnow222/agent-team-state">Agent Team State</a></li>
+</ul>
 </td>
 <td width="33%" valign="top">
-<b>Shipped products</b><br>
-<a href="https://apps.apple.com/us/developer/westhaven-holdings-llc/id1827716142">Three consumer iOS apps on the App Store</a>, built nights and weekends.
+<p><b>Shipped products</b><br>
+Three consumer iOS apps on the App Store, built nights and weekends.</p>
+<ul>
+<li><a href="https://apps.apple.com/us/developer/westhaven-holdings-llc/id1827716142">App Store portfolio</a></li>
+</ul>
 </td>
 </tr>
 </table>
