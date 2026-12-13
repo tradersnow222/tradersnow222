@@ -20,15 +20,15 @@ Get in touch:
 <tr>
 <td width="33%" valign="top">
 <b>Vendor and customer workflows</b><br>
-Turning messy intake, research, and approvals into a record a team can actually reuse.
+Turning messy <a href="https://github.com/tradersnow222/enterprise-vendor-management">vendor intake, research, and approvals</a> and <a href="https://github.com/tradersnow222/sa-discovery-bot">post-sale discovery</a> into records a team can actually reuse.
 </td>
 <td width="33%" valign="top">
 <b>Agent teams</b><br>
-Grok Bots and Cursor cloud agents that plan, build, and stop for a human decision.
+<a href="https://github.com/tradersnow222/snowstack">Grok Bots</a> and Cursor cloud agents with <a href="https://github.com/tradersnow222/agent-team-state">verified shared state</a> that plan, build, and stop for a human decision.
 </td>
 <td width="33%" valign="top">
 <b>Shipped products</b><br>
-Three consumer iOS apps on the App Store, built nights and weekends.
+<a href="https://apps.apple.com/us/developer/westhaven-holdings-llc/id1827716142">Three consumer iOS apps on the App Store</a>, built nights and weekends.
 </td>
 </tr>
 </table>
