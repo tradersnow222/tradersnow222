@@ -4,7 +4,7 @@ I build AI agent workflows to solve business problems, and I ship consumer mobil
 
 I scope the work, agents help build it, and I review every change before it ships. Lately that looks like vendor review, post-sale discovery, and a small team of Grok Bots orchestrating agents Grok Build.
 
-I'm open to my next role, especially remote DevRel, solutions engineering, and applied AI work. 
+I'm open to my next role, especially remote AI enablement, solutions engineering, and any applied AI work. 
 
 Get in touch:
 
