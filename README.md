@@ -14,7 +14,7 @@ Get in touch:
 &nbsp;
 </p>
 
-<p><a href="https://tradersnow222.github.io/">Portfolio</a> · <a href="https://tradersnow222.github.io/unhinged/">/unhinged prompting skill: test results</a></p>
+<p><a href="https://tradersnow222.github.io/">Portfolio</a> 
 
 ### What I've been working on
 
