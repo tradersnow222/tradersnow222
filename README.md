@@ -1,10 +1,10 @@
-#### Hey, I'm Matt! 
+#### Hey, I'm Matt! 👋
 
-I build AI agent workflows to solve business problems, and I ship consumer mobile apps on the side.
+I'm in North Idaho, chasing powder days and trying to keep up with AI by building with every new model I can get my hands on, frontier and open weight.
 
-I scope the work, agents help build it, and I review every change before it ships. Lately that looks like vendor review, post-sale discovery, and a small team of Grok Bots orchestrating agents Grok Build.
+My Grok Bots run the show and Grok Build agents ship the code, and I keep pushing to see how much can run on its own.
 
-I'm open to my next role, especially remote AI enablement, solutions engineering, and any applied AI work. 
+Open to my next role in AI enablement, solutions engineering, or applied AI. Remote from Idaho, in SF and Seattle often. Say hi on X [@trader_snow](https://x.com/trader_snow) 🤙
 
 Get in touch:
 
