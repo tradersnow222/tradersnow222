@@ -14,8 +14,6 @@ Get in touch:
 &nbsp;
 </p>
 
-<p><a href="https://tradersnow222.github.io/">Portfolio</a> 
-
 ### What I've been working on
 
 <table>
