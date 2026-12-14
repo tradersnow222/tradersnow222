@@ -14,6 +14,8 @@ Get in touch:
 &nbsp;
 </p>
 
+<p><a href="https://tradersnow222.github.io/">Portfolio</a> · <a href="https://tradersnow222.github.io/unhinged/">/unhinged prompting skill: test results</a></p>
+
 ### What I've been working on
 
 <table>
@@ -31,7 +33,7 @@ Turning messy intake, research, and approvals into records a team can reuse.</p>
 Grok Bots and Cursor cloud agents that plan, build, and stop for a human decision.</p>
 <ul>
 <li><a href="https://github.com/tradersnow222/snowstack">Snowstack</a></li>
-<li><a href="https://github.com/tradersnow222/agent-team-state">Agent Team State</a></li>
+<li><a href="https://github.com/tradersnow222/agent-source-of-truth">Agent Source of Truth</a></li>
 </ul>
 </td>
 <td width="33%" valign="top">
