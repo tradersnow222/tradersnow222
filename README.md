@@ -1,10 +1,10 @@
-#### Hey, I'm Matt! 👋
+Hey, I'm Matt! 👋
 
 I'm in North Idaho, chasing powder days and trying to keep up with AI by building with every new model I can get my hands on, frontier and open weight.
 
 My Grok Bots run the show and Grok Build agents ship the code, and I keep pushing to see how much can run on its own.
 
-Open to my next role in AI enablement, solutions engineering, or applied AI. Remote from Idaho, in SF and Seattle often. Say hi on X [@trader_snow](https://x.com/trader_snow) 🤙
+Open to my next role in AI enablement, solutions engineering, or applied AI. Remote from Idaho, in SF and Seattle often.
 
 Get in touch:
 
