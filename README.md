@@ -18,6 +18,15 @@ Get in touch:
 
 <table>
 <tr>
+<td colspan="3" valign="top">
+<p><b>Grok Usage Forecast</b><br>
+Signed and notarized macOS menu bar app + WidgetKit desktop widgets for Grok weekly usage forecasting (on-device, live burn pace, run-out estimate, and interactive weekly chart).</p>
+<ul>
+<li><a href="https://github.com/tradersnow222/grok-usage-forecast">grok-usage-forecast</a> (<a href="https://github.com/tradersnow222/grok-usage-forecast/releases/latest">latest release</a>)</li>
+</ul>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <p><b>Vendor and customer workflows</b><br>
 Turning messy intake, research, and approvals into records a team can reuse.</p>
@@ -28,7 +37,7 @@ Turning messy intake, research, and approvals into records a team can reuse.</p>
 </td>
 <td width="33%" valign="top">
 <p><b>Agent teams</b><br>
-Grok Bots and Cursor cloud agents that plan, build, and stop for a human decision.</p>
+Grok Bots and Grok Build agents that plan, build, and stop for a human decision.</p>
 <ul>
 <li><a href="https://github.com/tradersnow222/snowstack">Snowstack</a></li>
 <li><a href="https://github.com/tradersnow222/bot-source-of-truth">Bot Source of Truth</a></li>
