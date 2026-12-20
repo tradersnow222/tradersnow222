@@ -1,50 +1,44 @@
-Hey, I'm Matt! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Matt Snow: AI Enablement and Solutions Architect" src="assets/header-dark.svg" width="100%">
+</picture>
 
-I'm in North Idaho, chasing powder days and trying to keep up with AI by building with every new model I can get my hands on, frontier and open weight.
+I design AI agent systems, run them on my own work every day, and ship deterministic workflows and native tools from prototype to rollout. Currently running a multi-agent team with Grok Bot and Grok Build.
 
-Currently using Grok Bot to run the show and Grok Build agents ship the code, and I keep pushing to see how much can run on its own.
+[Proof site](https://tradersnow222.github.io) · [X (@trader_snow)](https://x.com/trader_snow) · [LinkedIn](https://www.linkedin.com/in/mattclarksnow/)
 
-Open to my next role in AI enablement, solutions engineering, or applied AI. Remote from Idaho, in SF and Seattle often.
-
-Get in touch:
-
-<p>
-<a href="https://x.com/trader_snow"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/mattclarksnow/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-&nbsp;
-</p>
-
-### What I've been working on
+### Flagship builds
 
 <table>
-<tr>
-<td width="33%" valign="top">
-<p><b>Vendor and customer workflows</b><br>
-Turning messy intake, research, and approvals into records a team can reuse.</p>
-<ul>
-<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a> (<a href="https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ">live bot</a>)</li>
-<li><a href="https://github.com/tradersnow222/sa-discovery-bot">SA Discovery Bot</a></li>
-</ul>
-</td>
-<td width="33%" valign="top">
-<p><b>Agent teams</b><br>
-Grok Bots and Grok Build agents that plan, build, and stop for a human decision.</p>
-<ul>
-<li><a href="https://github.com/tradersnow222/snowstack">Snowstack</a> (agent skills)</li>
-<li><a href="https://github.com/tradersnow222/bot-source-of-truth">Bot Source of Truth</a></li>
-<li><a href="https://github.com/tradersnow222/grok-usage-forecast">Grok Usage Forecast</a> (<a href="https://github.com/tradersnow222/grok-usage-forecast/releases/latest">latest release</a>)</li>
-</ul>
-</td>
-<td width="33%" valign="top">
-<p><b>Shipped products</b><br>
-Three consumer iOS apps on the App Store, built nights and weekends.</p>
-<ul>
-<li><a href="https://apps.apple.com/us/developer/westhaven-holdings-llc/id1827716142">App Store portfolio</a></li>
-</ul>
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tradersnow222/grok-usage-forecast">
+        <img src="https://raw.githubusercontent.com/tradersnow222/grok-usage-forecast/main/docs/popover.png" alt="Grok Usage Forecast macOS popover" width="100%" height="180" style="object-fit: cover; border-radius: 6px;">
+      </a>
+      <p><b><a href="https://github.com/tradersnow222/grok-usage-forecast">Grok Usage Forecast</a></b><br>
+      Signed, notarized macOS menu bar app and WidgetKit widgets for on-device weekly usage forecasting. <a href="https://github.com/tradersnow222/grok-usage-forecast/releases/latest">Download macOS</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tradersnow222.github.io/unhinged/">
+        <img src="https://raw.githubusercontent.com/tradersnow222/tradersnow222.github.io/main/unhinged/og.png" alt="/unhinged prompting skill benchmark" width="100%" height="180" style="object-fit: cover; border-radius: 6px;">
+      </a>
+      <p><b><a href="https://tradersnow222.github.io/unhinged/">/unhinged</a></b><br>
+      Open prompting skill and 10-prompt benchmark comparing plain, precision reframe, and ambitious rewrites. <a href="https://github.com/tradersnow222/snowstack/tree/main/skills/unhinged">Skill repo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tradersnow222/enterprise-vendor-management">
+        <img src="https://raw.githubusercontent.com/tradersnow222/enterprise-vendor-management/main/docs/architecture-dark.svg" alt="Enterprise Vendor Management 4-stage lifecycle" width="100%">
+      </a>
+      <p><b><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a></b><br>
+      4-stage vendor lifecycle workflow with deterministic risk-tier routing and fail-closed human approvals. <a href="https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ">Live template</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b><a href="https://github.com/tradersnow222/bot-source-of-truth">Bot Source of Truth</a></b><br>
+      Append-only event log, single-writer fact CLI, deterministic renderer, and fail-closed report verifier so multi-agent teams cannot hallucinate dates, counts, or statuses.</p>
+      <p><b>Also shipped:</b> <a href="https://github.com/tradersnow222/snowstack">Snowstack</a> (open Grok Bot skills) · <a href="https://apps.apple.com/us/developer/westhaven-holdings-llc/id1827716142">3 live iOS apps on the App Store</a></p>
+    </td>
+  </tr>
 </table>
-
----
-
-When AFK, I love snowboarding and dog training, and keep a small bot team to run day-to-day life stuff.
