@@ -1,3 +1,5 @@
+[https://tradersnow222.github.io/](https://tradersnow222.github.io/)
+
 Hey, I'm Matt! 👋
 
 I'm in North Idaho, building with every new model I can get my hands on, frontier and open weight.
@@ -22,25 +24,23 @@ Get in touch:
 <p><b>Vendor and customer workflows</b><br>
 Turning messy intake, research, and approvals into records a team can reuse.</p>
 <ul>
-<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a> (<a href="https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ">live bot</a>)</li>
-<li><a href="https://github.com/tradersnow222/sa-discovery-bot">SA Discovery Bot</a></li>
+<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a> (formerly Acme vendor review) (<a href="https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ">live bot</a>)</li>
 </ul>
 </td>
 <td width="33%" valign="top">
 <p><b>Agent teams</b><br>
 Grok Bots and Grok Build agents that plan, build, and stop for a human decision.</p>
 <ul>
-<li><a href="https://github.com/tradersnow222/snowstack">Snowstack</a> (agent skills)</li>
 <li><a href="https://github.com/tradersnow222/bot-source-of-truth">Bot Source of Truth</a></li>
-<li><a href="https://github.com/tradersnow222/grok-usage-forecast">Grok Usage Forecast</a> (<a href="https://github.com/tradersnow222/grok-usage-forecast/releases/latest">latest release</a>)</li>
 </ul>
 </td>
 <td width="33%" valign="top">
-<p><b>Shipped products</b><br>
-Three consumer iOS apps on the App Store, shipped solo.</p>
+<p><b>Grok Usage Forecast</b></p>
 <ul>
-<li><a href="https://apps.apple.com/us/app/amped-lifespan-tracker/id6748860588">Amped: Lifespan Tracker</a></li>
+<li><a href="https://github.com/tradersnow222/grok-usage-forecast">Grok Usage Forecast</a> (<a href="https://github.com/tradersnow222/grok-usage-forecast/releases/latest">latest release</a>)</li>
 </ul>
 </td>
 </tr>
 </table>
+
+<p><a href="https://apps.apple.com/us/app/amped-lifespan-tracker/id6748860588">Amped: Lifespan Tracker (live iOS app, shipped solo)</a></p>
