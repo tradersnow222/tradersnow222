@@ -12,6 +12,7 @@ Get in touch:
 <a href="https://x.com/trader_snow"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/mattclarksnow/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://tradersnow222.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<a href="https://tradersnow222.github.io/Resume-Matt-Snow.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-10B981?style=for-the-badge&logo=read-the-docs&logoColor=white"></a>
 &nbsp;
 </p>
 
@@ -23,14 +24,14 @@ Get in touch:
 <p><b>Vendor and customer workflows</b><br>
 Turning messy intake, research, and approvals into records a team can reuse.</p>
 <ul>
-<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a> (formerly Acme vendor review) (<a href="https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ">live bot</a>)</li>
+<li><a href="https://github.com/tradersnow222/enterprise-vendor-management">Enterprise Vendor Management</a> (<a href="https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ">live bot</a>)</li>
 </ul>
 </td>
 <td width="33%" valign="top">
 <p><b>Agent teams</b><br>
 Grok Bots and Grok Build agents that plan, build, and stop for a human decision.</p>
 <ul>
-<li><a href="https://github.com/tradersnow222/bot-source-of-truth">Bot Source of Truth</a></li>
+<li><a href="https://github.com/tradersnow222/grok-bot-second-brain">Grok Bot Second Brain</a></li>
 </ul>
 </td>
 <td width="33%" valign="top">
