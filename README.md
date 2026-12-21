@@ -1,6 +1,6 @@
 Hey, I'm Matt! 👋
 
-I'm in North Idaho, chasing powder days and trying to keep up with AI by building with every new model I can get my hands on, frontier and open weight.
+I'm in North Idaho, building with every new model I can get my hands on, frontier and open weight.
 
 Currently using Grok Bot to run the show and Grok Build agents to ship the code, and I keep pushing to see how much can run on its own.
 
@@ -37,14 +37,10 @@ Grok Bots and Grok Build agents that plan, build, and stop for a human decision.
 </td>
 <td width="33%" valign="top">
 <p><b>Shipped products</b><br>
-Three consumer iOS apps on the App Store, built nights and weekends.</p>
+Three consumer iOS apps on the App Store, shipped solo.</p>
 <ul>
-<li><a href="https://apps.apple.com/us/developer/westhaven-holdings-llc/id1827716142">App Store portfolio</a></li>
+<li><a href="https://apps.apple.com/us/app/amped-lifespan-tracker/id6748860588">Amped: Lifespan Tracker</a></li>
 </ul>
 </td>
 </tr>
 </table>
-
----
-
-When AFK, I love snowboarding and dog training, and keep a small bot team to run day-to-day life stuff.
