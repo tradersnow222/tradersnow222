@@ -2,7 +2,7 @@ Hey, I'm Matt! 👋
 
 I'm in North Idaho, chasing powder days and trying to keep up with AI by building with every new model I can get my hands on, frontier and open weight.
 
-Currently using Grok Bot to run the show and Grok Build agents ship the code, and I keep pushing to see how much can run on its own.
+Currently using Grok Bot to run the show and Grok Build agents to ship the code, and I keep pushing to see how much can run on its own.
 
 Open to my next role in AI enablement, solutions engineering, or applied AI. Remote from Idaho, in SF and Seattle often.
 
