@@ -21,6 +21,13 @@ Get in touch:
 <table>
 <tr>
 <td width="33%" valign="top">
+<p><b>Customer discovery</b><br>
+The discovery step that comes before the build: scope the customer problem first, with questions, a playback, a process map, and a success number.</p>
+<ul>
+<li><a href="https://github.com/tradersnow222/sa-discovery-bot">SA Discovery Bot</a></li>
+</ul>
+</td>
+<td width="33%" valign="top">
 <p><b>Vendor and customer workflows</b><br>
 Turning messy intake, research, and approvals into records a team can reuse.</p>
 <ul>
@@ -28,17 +35,19 @@ Turning messy intake, research, and approvals into records a team can reuse.</p>
 </ul>
 </td>
 <td width="33%" valign="top">
-<p><b>Agent teams</b><br>
-Grok Bots and Grok Build agents that plan, build, and stop for a human decision.</p>
-<ul>
-<li><a href="https://github.com/tradersnow222/grok-bot-second-brain">Grok Bot Second Brain</a></li>
-</ul>
-</td>
-<td width="33%" valign="top">
 <p><b>Grok Usage Widget</b><br>
 Local macOS menu bar widget tracking live Grok Bot and Grok Build usage pace.</p>
 <ul>
 <li><a href="https://github.com/tradersnow222/grok-usage-forecast">Grok Usage Forecast</a> (<a href="https://github.com/tradersnow222/grok-usage-forecast/releases/latest">latest release</a>)</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td colspan="3" valign="top">
+<p><b>Agent teams</b><br>
+Grok Bots and Grok Build agents that plan, build, and stop for a human decision.</p>
+<ul>
+<li><a href="https://github.com/tradersnow222/grok-bot-second-brain">Grok Bot Second Brain</a></li>
 </ul>
 </td>
 </tr>
